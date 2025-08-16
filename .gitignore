@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+echo "# Todo-CRUD-API" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/priyanshisingh3323/Todo-CRUD-API.git
+git push -u origin main
+
